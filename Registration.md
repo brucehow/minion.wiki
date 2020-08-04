@@ -15,5 +15,8 @@ Discord ID | The Discord Discriminator (e.g. Bruce#1234, this will be validated 
 If registration is successful, a new user row will be inserted into the Database along with its accompanying row in the other tables. The user should automatically be assigned with the `Member` role and should be able to use commands such as `.profile` or `.leaderboard`.
 
 ## Registration Extention
-This occurs when the user is already in the database and has its Member expiry extended. The expiry date is set under the \Constant
+This occurs when the user is already in the database and has its Member expiry extended. The expiry date is set under the `Constants.java` file and will need to be changed annually.
+
+## Registration Failure
+Check the dialogue or `bot.log` for more details.
 
