@@ -62,5 +62,33 @@ This requires a comma-separated list of badge enum values. These badges are extr
 
 These badges are applied manually by executing the appropriate SQL query and should be carefully executed.
 
+## Queries
+Here are some useful queries for profile updates.
 
 
+**View the list of users who do not have the RiftChampionsParticipant badge and require it**
+```mysql
+select p.student_id from profiles p, points pt 
+where badges not like "%RiftChampionsParticipant%" 
+and p.student_id = pt.student_id 
+and pt.points != 0;
+```
+
+**Updating them to have the participant badge**
+```mysql
+update profiles set badges = "RiftChampionsParticipant" 
+where badges not like "%RiftChampionsParticipant%" 
+and student_id in (select pt.student_id from (select * from points) pt where pt.points != 0);
+```
+
+**Get top ten points**
+```mysql
+select * from points order by points desc limit 10;
+```
+
+**Use to update individual badge, need to change concat value and student id**
+```mysql
+update profiles set badges=concat(badges, ",RiftChampions$place") where student_id = $studentId
+
+# Where $place and $studentId are replaced accordingly
+```
