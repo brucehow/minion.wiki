@@ -2,8 +2,6 @@ User registration can be done using the `.register` command.
 
 This command takes in 5 arguments which must be supplied as a **line separated entity**. It can be separated in the chat by moving to a new line with `shift+enter`
 
-![.register Full Name Student ID Summoner Name Discord ID](https://i.imgur.com/yb2hMYB.png)
-
 | Argument | Description |
 | --- | --- |
 Full Name | Student Full Name
