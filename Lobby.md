@@ -2,8 +2,6 @@ The `.lobby` command is mainly used to create in-house lobbies and has been wide
 
 This command takes in 2 arguments which must be supplied as a line separated entity. It can be separated in the chat by moving to a new line with shift+enter
 
-![.register Title Description](https://i.imgur.com/lTKOXkt.png)
-
 | Argument | Description |
 | --- | --- |
 Title | Lobby Title
